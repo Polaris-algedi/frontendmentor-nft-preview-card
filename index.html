@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | NFT preview card component</title>
+
+</head>
+<body>
+
+  <main class="nft-card">
+    <div class="nft-card__image-wrapper">
+      <img src="./images/image-equilibrium.jpg" alt="A glowing, translucent 3D cube with red and blue highlights on a dark blue background." class="nft-card__image">
+      <div class="nft-card__overlay">
+        <img src="./images/icon-view.svg" alt="View" class="nft-card__view-icon">
+      </div>
+    </div>
+
+    <div class="nft-card__content">
+      <h1 class="nft-card__title"><a href="#">Equilibrium #3429</a></h1>
+      <p class="nft-card__description">Our Equilibrium collection promotes balance and calm.</p>
+      
+      <div class="nft-card__meta">
+        <div class="nft-card__price">
+          <img src="./images/icon-ethereum.svg" alt="" class="nft-card__icon">
+          <span>0.041 ETH</span>
+        </div>
+        <div class="nft-card__time">
+          <img src="./images/icon-clock.svg" alt="" class="nft-card__icon">
+          <span>3 days left</span>
+        </div>
+      </div>
+
+      <hr class="nft-card__line">
+
+      <div class="nft-card__footer">
+        <img src="./images/image-avatar.png" alt="Jules Wyvern" class="nft-card__avatar">
+        <p class="nft-card__creator">Creation of <a href="#" class="nft-card__creator-link">Jules Wyvern</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
